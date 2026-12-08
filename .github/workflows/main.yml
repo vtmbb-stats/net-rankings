@@ -3,7 +3,8 @@ name: Update NET Rankings
 on:
   schedule:
     # NCAA posts the NET in the morning. Two runs a day (approx. 9 AM and 3 PM ET);
-    # nothing is committed when the rankings haven't changed.
+    # every run commits net_meta.json so the site's "Last Updated" shows the latest check
+    # (and the repo stays active, so GitHub doesn't disable the schedule after 60 idle days).
     - cron: "0 14 * * *"
     - cron: "18 20 * * *"
   workflow_dispatch:
@@ -36,15 +37,19 @@ jobs:
       - name: Scrape NET rankings and rebuild data files
         run: python scrape_net_rankings.py
 
-      - name: Commit and push if rankings changed
+      - name: Commit and push
         run: |
           git config user.name "GitHub Actions Bot"
           git config user.email "actions@github.com"
           git add net_rankings_data.csv net_rankings_daily.csv net_ranks_by_season.json net_meta.json
-          # Ignore runs where only the "last checked" timestamp moved.
-          if git diff --staged --quiet -- net_rankings_data.csv net_rankings_daily.csv net_ranks_by_season.json; then
-            echo "No ranking changes; nothing to commit."
+          if git diff --staged --quiet; then
+            echo "Nothing changed; nothing to commit."
             exit 0
           fi
-          git commit -m "Update NET rankings data - $(TZ=America/New_York date +'%Y-%m-%d')"
+          if git diff --staged --quiet -- net_rankings_data.csv net_rankings_daily.csv net_ranks_by_season.json; then
+            # Only the "last checked" timestamp moved.
+            git commit -m "Record NET check - $(TZ=America/New_York date +'%Y-%m-%d %H:%M')"
+          else
+            git commit -m "Update NET rankings data - $(TZ=America/New_York date +'%Y-%m-%d')"
+          fi
           git push
