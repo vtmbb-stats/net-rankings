@@ -35,7 +35,7 @@ Bucknell,Mid-Major Play,Patriot,4-9,0-1,292,279,215,334,276,279.2
 Buffalo,Mid-Major Play,MAC,3-8,0-1,194,345,341,197,199,255.2
 Butler,Power 5,Big East,8-6,0-3,125,67,81,84,85,88.4
 CSU Bakersfield,Mid-Major Play,Big West,5-5,0-0,298,259,249,330,149,257.0
-CSUN,Mid-Major Play,Big West,5-5,0-1,335,226,111,189,187,209.6
+CSUN,Mid-Major Play,Big West,5-5,0-1,335,226,111,189,186,209.4
 Cal Poly,Mid-Major Play,Big West,2-8,0-3,311,341,182,227,207,253.6
 Cal St. Fullerton,Mid-Major Consider,Big West,6-4,0-3,126,235,348,180,117,201.2
 California,Power 5,ACC,10-3,1-3,315,127,126,72,69,141.8
@@ -99,7 +99,7 @@ George Mason,Mid-Major Avoid,Atlantic 10,11-2,0-1,139,94,73,94,91,98.2
 George Washington,Mid-Major Avoid,Atlantic 10,11-2,1-0,211,188,136,92,49,135.2
 Georgetown,Power 5,Big East,9-5,0-3,240,201,89,87,113,146.0
 Georgia,Power 5,SEC,10-3,0-2,157,95,38,33,70,78.6
-Georgia St.,Mid-Major Play,Sun Belt,4-9,0-1,291,225,266,306,204,258.4
+Georgia St.,Mid-Major Play,Sun Belt,4-9,0-1,291,225,266,306,205,258.6
 Georgia Tech,Power 5,ACC,8-6,0-3,177,122,116,169,195,155.8
 Gonzaga,Mid-Major Avoid,Pac-12,6-5,1-5,8,14,7,10,30,13.8
 Grambling,Mid-Major Play,SWAC,5-6,0-3,186,276,323,305,221,262.2
@@ -171,7 +171,7 @@ Miami (OH),Mid-Major Avoid,MAC,9-2,0-0,287,237,141,65,97,165.4
 Michigan,Power 5,Big Ten,8-5,2-4,57,130,18,1,72,55.6
 Michigan St.,Power 5,Big Ten,12-1,2-1,33,22,9,11,23,19.6
 Middle Tenn.,Mid-Major Avoid,CUSA,6-5,0-2,109,290,107,162,174,168.4
-Milwaukee,Mid-Major Play,Horizon,1-12,0-5,210,212,132,253,260,213.4
+Milwaukee,Mid-Major Play,Horizon,1-12,0-5,210,212,132,253,261,213.6
 Minnesota,Power 5,Big Ten,9-4,2-3,222,84,93,82,38,103.8
 Mississippi St.,Power 5,SEC,9-4,0-1,53,36,34,108,46,55.4
 Mississippi Val.,Mid-Major Play,SWAC,0-12,0-7,358,362,364,365,338,357.4
@@ -206,7 +206,7 @@ North Dakota St.,Mid-Major Consider,Summit League,3-12,0-1,217,256,137,116,272,1
 North Florida,Mid-Major Play,ASUN,6-6,0-3,236,252,262,337,202,257.8
 North Texas,Mid-Major Avoid,American,7-5,0-0,30,81,64,135,164,94.8
 Northeastern,Mid-Major Play,CAA,5-9,0-2,309,243,208,287,200,249.4
-Northern Ariz.,Mid-Major Play,Big Sky,2-8,0-5,230,313,251,315,186,259.0
+Northern Ariz.,Mid-Major Play,Big Sky,2-8,0-5,230,313,251,315,187,259.2
 Northern Colo.,Mid-Major Consider,Big Sky,3-7,0-2,237,187,119,148,287,195.6
 Northern Ky.,Mid-Major Consider,Horizon,6-6,0-1,151,180,227,186,282,205.2
 Northwestern,Power 5,Big Ten,6-7,0-4,37,51,53,61,165,73.4
@@ -228,7 +228,7 @@ Penn,Mid-Major Consider,Ivy League,8-4,0-1,138,214,306,146,136,188.0
 Penn St.,Power 5,Big Ten,9-5,1-3,41,85,62,138,110,87.2
 Pepperdine,Mid-Major Play,WCC,8-4,0-0,208,222,229,275,142,215.2
 Pittsburgh,Power 5,ACC,13-1,1-1,56,32,61,106,37,58.4
-Portland,Mid-Major Play,WCC,5-8,1-0,168,298,288,223,223,240.0
+Portland,Mid-Major Play,WCC,5-8,1-0,168,298,288,223,222,239.8
 Portland St.,Mid-Major Consider,Big Sky,5-5,0-1,254,250,204,145,135,197.6
 Prairie View,Mid-Major Play,SWAC,0-9,0-5,281,327,356,301,323,317.6
 Presbyterian,Mid-Major Play,Big South,4-8,0-4,353,281,239,258,228,271.8
@@ -332,10 +332,10 @@ UTRGV,Mid-Major Play,Southland,5-6,0-1,259,329,245,126,209,233.6
 UTSA,Mid-Major Play,American,4-7,0-1,284,262,200,342,301,277.8
 Utah,Power 5,Big 12,7-6,0-1,80,47,72,133,229,112.2
 Utah St.,Mid-Major Avoid,Pac-12,11-2,3-2,23,43,43,25,13,29.4
-Utah Tech,Mid-Major Play,Big Sky,4-7,0-3,158,280,309,177,222,229.2
-Utah Valley,Mid-Major Avoid,Big West,5-5,1-0,58,166,108,86,205,124.6
+Utah Tech,Mid-Major Play,Big Sky,4-7,0-3,158,280,309,177,223,229.4
+Utah Valley,Mid-Major Avoid,Big West,5-5,1-0,58,166,108,86,204,124.4
 VCU,Mid-Major Avoid,Atlantic 10,10-3,0-2,54,70,33,44,74,55.0
-VMI,Mid-Major Play,SoCon,4-6,0-2,355,357,294,359,261,325.2
+VMI,Mid-Major Play,SoCon,4-6,0-2,355,357,294,359,260,325.0
 Valparaiso,Mid-Major Play,MVC,7-4,1-0,294,303,203,157,167,224.8
 Vanderbilt,Power 5,SEC,13-0,3-0,81,202,47,15,3,69.6
 Vermont,Mid-Major Consider,America East,4-10,0-1,112,103,234,229,240,183.6
